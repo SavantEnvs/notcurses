@@ -1,0 +1,6 @@
+project: savantenvs/notcurses
+target: notcurses-plane
+cmds:
+  - cmd: /mayhem/fuzz_plane
+    libfuzzer: true
+    timeout: 10

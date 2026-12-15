@@ -1,0 +1,6 @@
+project: savantenvs/notcurses
+target: notcurses-reader
+cmds:
+  - cmd: /mayhem/fuzz_reader
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,6 @@
+project: savantenvs/notcurses
+target: notcurses-pty-kitty
+cmds:
+  - cmd: /mayhem/fuzz_pty_kitty
+    libfuzzer: true
+    timeout: 10

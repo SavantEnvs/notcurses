@@ -1,0 +1,9 @@
+project: savantenvs/notcurses
+target: notcurses-input
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/notcurses-input/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_input
+    libfuzzer: true
+    timeout: 10

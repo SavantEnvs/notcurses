@@ -1,0 +1,6 @@
+project: savantenvs/notcurses
+target: notcurses-direct
+cmds:
+  - cmd: /mayhem/fuzz_direct
+    libfuzzer: true
+    timeout: 10
