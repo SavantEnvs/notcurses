@@ -1,0 +1,9 @@
+project: savantenvs/notcurses
+target: notcurses-text
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/notcurses-text/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_text
+    libfuzzer: true
+    timeout: 10

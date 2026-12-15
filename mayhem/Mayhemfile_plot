@@ -1,0 +1,6 @@
+project: savantenvs/notcurses
+target: notcurses-plot
+cmds:
+  - cmd: /mayhem/fuzz_plot
+    libfuzzer: true
+    timeout: 10

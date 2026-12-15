@@ -1,0 +1,9 @@
+project: savantenvs/notcurses
+target: notcurses-tfman
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/notcurses-tfman/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_tfman
+    libfuzzer: true
+    timeout: 10

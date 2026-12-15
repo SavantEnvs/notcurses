@@ -1,0 +1,6 @@
+project: savantenvs/notcurses
+target: notcurses-blit
+cmds:
+  - cmd: /mayhem/fuzz_blit
+    libfuzzer: true
+    timeout: 10

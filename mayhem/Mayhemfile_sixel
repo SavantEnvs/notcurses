@@ -1,0 +1,9 @@
+project: savantenvs/notcurses
+target: notcurses-sixel
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/notcurses-sixel/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_sixel
+    libfuzzer: true
+    timeout: 10
